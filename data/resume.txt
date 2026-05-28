@@ -1,0 +1,50 @@
+ARIN SAHNI
++91 8726863657 | arinsahni1507@gmail.com | LinkedIn | GitHub
+EDUCATION
+B.TECH (Computer Engineering) 2023–2027 Delhi Technological University, New Delhi 8.47
+CBSE (Class XII) 2021 St Xavier’s High School 93.2%
+CBSE (Class X) 2019 St Xavier’s High School 97.2%
+WORK EXPERIENCE
+Research Intern - ISEA December 2025 – January 2026
+• Developed a Subject Allotment Portal using a custom round-robin algorithm for MANIT Bhopal, optimizing faculty workload
+distribution via React 19, Node.js, and PostgreSQL.
+• Conducted packet-level network analysis and digital forensic investigations using Wireshark and FTK Toolkit to identify
+system vulnerabilities and analyze device-level artifacts for cybersecurity case studies.
+Product and Strategy Intern - AppOyster August 2025 – November 2025
+• Developed an AI-enabled support chatbot, leading end-to-end execution from PRD formulation and success metric definition
+to structured user testing, optimizing conversational flows and reducing support load by 80%.
+• Designed data-driven pricing and retention strategies by leveraging user segmentation, feature-usage analytics, and be-
+havioral insights, identifying key user cohorts and improving conversion predictability and long-term engagement.
+Data Analytics and Growth Intern - Zeepty August 2024 – January 2025
+• Performed user behavior and funnel analysis across acquisition and engagement stages, running 5+ A/B tests to identify
+high-intent segments, optimize content strategies, and improve organic traffic by 30%.
+• Built automated dashboards and analytics pipelines to track key growth metrics including engagement, reach, and conver-
+sion rates, enabling data-driven decision-making and supporting growth to 15K+ followers and 200K+ impressions.
+POSITIONS OF RESPONSIBILITY
+Treasurer - Entrepreneurship Cell DTU August 2025 – Present
+◦ Led a team of 200+ people to conduct North India’s Largest E-Summit and co-led Google Startup Weekend 2025, managing
+end-to-end logistics, comprehensive budgeting, and mentor outreach for 100+ participants.
+◦ Secured sponsorships from DS Group and Dunkin’ Donuts, generating over 6L+ in funding.
+General Secretary - Sahitya Official Literary and Debating Society July 2025 – Present
+◦ Directed Sahitya’s digital strategy delivering 100K+ impressions and increased engagement by 35%.
+◦ Published two works named Silver Bird and Nine Watt Cafe.
+ACADEMIC PROJECTS
+Subject Allotment Portal – MANIT Bhopal GitHub
+• Developed an automated faculty allocation system using React 19, Node.js, and PostgreSQL to replace manual scheduling
+for the Computer Science department at MANIT Bhopal.
+• Designed a Round-Robin and Seniority-Based Algorithm with Drizzle ORM to manage complex constraints, including faculty
+rank, preference mapping, and theory/lab workload balancing.
+ChurnX - ML-Powered Customer Churn Predictor GitHub
+• Built an end-to-end churn prediction system with modular ML components (ingestion, preprocessing, feature engineering),
+reducing manual workload by 70%.
+• Delivered an interactive dashboard interface for business teams to visualize churn patterns drive better retention strategies.
+E-commerce Database Interface with Python & SQL GitHub
+• Developed a Python–MySQL automation system for fast SQL execution on 1M+ records, cutting manual query time by 40%
+through optimized ETL and schema redesign.
+• Automated cleansing and reporting scripts to enhance data accuracy and reduce handling time by 60%.
+TECHNICAL SKILLS
+• Programming and Data: Python, C++, SQL, Data Structures and Algorithms
+• Data and ML: Feature Engineering, Machine Learning Pipelines, Model Evaluation, Exploratory Data Analysis
+• Tools and Technologies: Streamlit, MS Excel, GitHub, REST APIs, Web Scraping, Wireshark, Packet Tracer
+• Product and Analytics: A/B Testing, Funnel Analytics, User Segmentation, Growth Strategy
+• Coursework and Soft Skills: DSA, DBMS, OS, CN, Strategic Thinking, Problem Solving, Stakeholder Management

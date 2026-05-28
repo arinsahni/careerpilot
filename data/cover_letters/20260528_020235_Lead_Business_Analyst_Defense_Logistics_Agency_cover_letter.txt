@@ -1,0 +1,26 @@
+[Your Name]
+[Your Address]
+[Your Phone Number]
+[Your Email]
+
+[Date]
+
+Hiring Manager
+Defense Logistics Agency
+[Agency Address]
+
+RE: Lead Business Analyst (Announcement Number: [Insert Announcement Number])
+
+Dear Hiring Manager,
+
+I am writing to express my strong interest in the Lead Business Analyst position with the Defense Logistics Agency. With a background in data analytics, strategic budget management, and complex system optimization, I am confident in my ability to contribute to the DLA’s mission of maintaining fiscal integrity and operational excellence. My experience in managing organizational budgets and automating financial reporting processes aligns directly with the requirements for this role.
+
+During my tenure as Treasurer for the Entrepreneurship Cell at DTU, I led comprehensive budgeting efforts for large-scale initiatives, including the coordination of logistics and funding acquisition totaling over 6L+. This experience required rigorous financial oversight, the ability to monitor expenditures against performance plans, and the facilitation of stakeholder outreach to ensure all organizational requirements were met. Furthermore, my project work involving the development of automated analytics pipelines and churn prediction models demonstrates my capacity to analyze complex datasets, identify valuation discrepancies, and provide data-driven business recommendations that improve long-term engagement and efficiency.
+
+I am particularly drawn to this role because of the DLA’s commitment to strategic financial management and the technical rigor required to support national defense logistics. My proficiency in Python, SQL, and advanced data modeling, combined with my experience in leading cross-functional teams to achieve organizational goals, positions me to effectively support the Planning, Programming, Budgeting, and Execution (PPBE) processes within your agency. I am eager to bring my analytical mindset and dedication to financial accuracy to the Defense Logistics Agency.
+
+Thank you for your time and consideration. I look forward to the possibility of discussing how my skills and experience can contribute to the success of your team.
+
+Sincerely,
+
+Arin Sahni

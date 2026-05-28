@@ -1,0 +1,7 @@
+requests
+python-dotenv
+crewai
+langchain-google-genai
+streamlit
+pypdf
+python-docx

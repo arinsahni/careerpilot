@@ -1,0 +1,76 @@
+<<UPDATED_RESUME_LATEX>>
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\setlist[itemize]{noitemsep, topsep=0pt}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{ARIN SAHNI}} \\
+    +91 8726863657 | arinsahni1507@gmail.com | New Delhi, India
+\end{center}
+
+\section{Professional Summary}
+Analytical professional with a background in program evaluation, data-driven strategy, and stakeholder management. Proven ability to identify operational inefficiencies, develop automated solutions, and provide actionable recommendations to support leadership. Adept at navigating complex cross-functional projects and translating technical data into strategic organizational improvements.
+
+\section{Education}
+\textbf{Delhi Technological University} \hfill 2023 -- 2027 \\
+Bachelor of Technology in Computer Engineering \hfill GPA: 8.47/10.0
+
+\section{Relevant Experience}
+\textbf{Product and Strategy Intern} | AppOyster \hfill Aug 2025 -- Nov 2025
+\begin{itemize}
+    \item Formulated Product Requirement Documents (PRDs) and defined success metrics to guide end-to-end execution of AI-driven support solutions.
+    \item Developed data-driven pricing and retention strategies by leveraging user segmentation and behavioral analytics to improve conversion predictability.
+    \item Optimized conversational flows, resulting in an 80\% reduction in support load through strategic process refinement.
+\end{itemize}
+
+\textbf{Data Analytics and Growth Intern} | Zeepty \hfill Aug 2024 -- Jan 2025
+\begin{itemize}
+    \item Executed funnel analysis and A/B testing to identify high-intent segments, directly contributing to a 30\% increase in organic traffic.
+    \item Built automated reporting dashboards to track key performance indicators, enabling leadership to make data-driven decisions.
+    \item Managed cross-functional coordination to support growth initiatives, reaching 15K+ followers and 200K+ impressions.
+\end{itemize}
+
+\textbf{Research Intern} | ISEAD \hfill Dec 2025 -- Jan 2026
+\begin{itemize}
+    \item Conducted packet-level network analysis and digital forensic investigations to identify system vulnerabilities.
+    \item Developed an automated Subject Allotment Portal, optimizing resource and workload distribution through custom algorithmic design.
+\end{itemize}
+
+\section{Leadership \& Coordination}
+\textbf{Treasurer} | Entrepreneurship Cell, DTU \hfill Aug 2025 -- Present
+\begin{itemize}
+    \item Managed comprehensive budgeting and logistics for large-scale events (E-Summit, Google Startup Weekend) with 100+ participants.
+    \item Secured 6L+ in corporate sponsorships, demonstrating strong negotiation and stakeholder engagement skills.
+\end{itemize}
+
+\section{Technical Skills}
+\begin{itemize}
+    \item \textbf{Analytical Tools:} Python (Pandas, NumPy), SQL, MS Excel, Data Visualization, A/B Testing.
+    \item \textbf{Methodologies:} Program Analysis, Funnel Analytics, Feature Engineering, Process Automation.
+    \item \textbf{Communication:} Technical Writing, Stakeholder Management, Strategic Planning.
+\end{itemize}
+
+\end{document}
+
+<<COVER_LETTER>>
+Dear Hiring Manager,
+
+I am writing to express my strong interest in the Management and Program Analyst (Senior Analyst) position within the Federal Aviation Administration’s Air Traffic Organization Service Center. With a background in data-driven strategy, process optimization, and complex project coordination, I am eager to contribute to the operational efficiency and safety of the National Airspace System.
+
+Throughout my experience, I have developed a rigorous approach to program analysis and problem-solving. During my tenure at AppOyster, I led the end-to-end execution of product strategies, where I was responsible for formulating requirements, defining success metrics, and optimizing internal workflows to reduce support loads by 80%. This experience required me to act as a bridge between technical teams and management, ensuring that proposed solutions were not only effective but aligned with broader organizational goals.
+
+My work at Zeepty further honed my ability to perform deep-dive funnel analysis and manage complex, cross-functional projects. I am adept at building automated reporting pipelines and dashboards that allow leadership to make informed, data-driven decisions. Whether managing budgets for large-scale initiatives at the Entrepreneurship Cell or conducting forensic network analysis during my research internship, I have consistently demonstrated the ability to identify operational challenges and devise actionable, sustainable solutions.
+
+I am particularly drawn to this role because of the FAA’s commitment to excellence and its critical mission. I understand that the Senior Analyst role requires a high degree of discretion, the ability to interpret complex policies, and the skill to negotiate with diverse stakeholders. I am confident that my analytical rigor, combined with my ability to communicate complex information to leadership, makes me a strong candidate for this position.
+
+Thank you for your time and consideration. I look forward to the possibility of discussing how my background in program analysis and strategic planning can support the Resource Management Group and the FAA’s mission-critical objectives.
+
+Sincerely,
+
+Arin Sahni

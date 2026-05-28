@@ -1,0 +1,24 @@
+Arin Sahni
++91 8726863657 | arinsahni1507@gmail.com
+
+[Date]
+
+Hiring Manager
+Social Security Administration
+Office of Personnel Management
+
+RE: IT Specialist (APPSW), Python Developer (Direct Hire Authority)
+
+Dear Hiring Manager,
+
+I am writing to express my strong interest in the Python Developer position with the Social Security Administration. As a Computer Engineering student at Delhi Technological University with a focus on AI/ML development and database management, I am eager to contribute my technical skills to the development of robust, large-scale applications that support the agency’s critical public service mission.
+
+Throughout my academic and professional experiences, I have developed a strong foundation in the technologies required for this role. My work developing an AI-enabled support chatbot demonstrated my ability to lead end-to-end execution, from defining success metrics to optimizing conversational flows, which resulted in an 80% reduction in support load. Furthermore, my project experience—specifically building an ML-powered customer churn predictor and an automated Python-MySQL interface—highlights my proficiency in integrating machine learning components and optimizing SQL-based data processing. I am highly comfortable working with Python, PostgreSQL, and Git, and I am accustomed to managing complex constraints through algorithmic design and iterative testing.
+
+Beyond my technical proficiency, I pride myself on my attention to detail and my commitment to customer service. In my role as Treasurer for the Entrepreneurship Cell and General Secretary for the Sahitya Society, I have successfully collaborated with cross-functional teams, managed significant budgets, and addressed the needs of diverse stakeholders. These experiences have honed my ability to translate technical requirements into user-focused solutions and communicate effectively within a team environment. I am confident that my analytical mindset, combined with my dedication to writing clean, maintainable code, will allow me to contribute immediately to the SSA’s ongoing IT initiatives.
+
+Thank you for your time and consideration of my application. I am eager to bring my technical background and problem-solving skills to your team and look forward to the possibility of discussing how my experience aligns with the needs of the Social Security Administration.
+
+Sincerely,
+
+Arin Sahni
